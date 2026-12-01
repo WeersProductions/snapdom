@@ -215,7 +215,13 @@ function textOnOneLine(el, snap, session) {
     UNBREAKABLE_TEXT.test(el.textContent.trim())) return false
   const doc = el.ownerDocument || document
   const walker = doc.createTreeWalker(el, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT)
-  const range = doc.createRange()
+  // One Range per document for the capture. WebKit and Chromium update every live Range on each
+  // DOM edit in the document, detached trees included, and a Range per call left one per row for
+  // the garbage collector: with 1,000 rows each node a frosted copy culled cost 10 to 20 times
+  // more in WebKit (backdropFilter.js).
+  const ranges = session.textRanges ||= new WeakMap()
+  let range = ranges.get(doc)
+  if (!range) ranges.set(doc, range = doc.createRange())
   let first = null
   let tall = 0
   let runs = 0
