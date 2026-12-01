@@ -754,8 +754,8 @@ function getSnapshot(el, preStyle = null, options = {}, shareInfo = null, sessio
 /**
  * Whether the items of a flex container overflow it along its inline axis, once per pass.
  * Decides the min-width floor of its items (inlineAllStyles): an item of an overflowing row
- * keeps its used width, any other can shrink (#406). The differential path asks again for the
- * rows a change touched (diff.js).
+ * keeps its used width (#520), any other keeps min-width:auto. The differential path asks
+ * again for the rows a change touched (diff.js).
  * @param {Element} parent - a flex container
  * @param {import('../core/session.js').ClonePass} session
  * @returns {boolean}
@@ -998,25 +998,20 @@ export function inlineAllStyles(source, clone, sessionOrCtx, opts) {
 
   freezeOneLine(source, clone, snap, flexItem, session)
 
-  // #406: foreignObject may resolve min-width:auto differently for flex/grid items, and a
-  // blanket *{min-width:0} breaks inline-flex+gap. The floor goes into the key, never `snap`,
-  // which outlives the capture and is shared with twins: there an item kept the floor of the
-  // first twin read, or of the capture before its row overflowed.
-  // Pinned by __tests__/module.styles.flexFloor.test.js.
+  // A flex/grid item keeps min-width:auto: its min-content floor decides where a wrapping
+  // row breaks and how flex-basis:0 items share a row, and the min-width:0 that #406 gave
+  // every item put such an item on a line it does not fit and squeezed its content. Only an
+  // item of an overflowing row gets a floor, its used width, so the clone's raster drift
+  // cannot squeeze it (#520). The floor goes into the key, never `snap`, which outlives the
+  // capture and is shared with twins: there an item kept the floor of the first twin read, or
+  // of the capture before its row overflowed.
+  // Pinned by __tests__/module.styles.flexFloor.test.js and module.styles.flexFloorAuto.test.js.
   let floor = ''
-  if (flexItem) {
-    const mw = pre.getPropertyValue('min-width')
-    if (!mw || mw === 'auto' || mw === '0px') {
-      floor = '0px'
-      const ox = pre.getPropertyValue('overflow-x')
-      const parent = source.parentElement
-      if (mw === 'auto' && (ox === 'visible' || ox === 'clip') && parent &&
-          getStyle(parent).display.includes('flex')) {
-        const overflow = flexRowOverflows(parent, session)
-        if (overflow) floor = snap.width
-      }
-      if (snap['min-width'] === floor) floor = ''
-    }
+  if (flexItem && pre.getPropertyValue('min-width') === 'auto') {
+    const ox = pre.getPropertyValue('overflow-x')
+    const parent = source.parentElement
+    if ((ox === 'visible' || ox === 'clip') && parent && getStyle(parent).display.includes('flex') &&
+        flexRowOverflows(parent, session)) floor = snap.width
   }
 
   // Only soften-eligible boxes (inline-sized, table, inline) key on content and flex-item

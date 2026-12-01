@@ -439,7 +439,7 @@ async function diffCapture(element, state, context, animated) {
       if (!key) continue
       items.push(item)
       const floor = !floored && geomOfKey(key)?.['min-width']
-      if (floor && floor !== '0px' && getComputedStyle(item).minWidth === 'auto') floored = true
+      if (floor && getComputedStyle(item).minWidth === 'auto') floored = true
     }
     if (floored === flexRowOverflows(row, sessionLike)) continue
     for (const item of items) {

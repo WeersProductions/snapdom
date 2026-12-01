@@ -282,7 +282,7 @@ const HARD_WIDTH_PROPS = new Set(['width', 'max-width', 'inline-size', 'max-inli
 // out upright (Playwright WebKit, demos/d-text-layout.html). Pinned by
 // __tests__/snapdom.mathmlTokens.test.js.
 const MATHML_TOKEN_TAGS = new Set(['mi', 'mn', 'mo', 'ms', 'mtext'])
-// Min-width longhands: kept verbatim when authored (or set to 0 by #406 on flex/grid items).
+// Min-width longhands: kept verbatim when authored (or the flex floor of inlineAllStyles).
 const MIN_WIDTH_PROPS = new Set(['min-width', 'min-inline-size'])
 
 /**
