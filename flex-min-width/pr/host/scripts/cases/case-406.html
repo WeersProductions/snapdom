@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- #406: an inline-flex button with gap and white-space:nowrap ("Send Invite" came out as "S end Invite").
+     Layout and styles from the issue's repro; the capture target is the card. -->
+<html>
+<head>
+<style>
+  *, *::before, *::after { box-sizing: border-box; border: 0 solid; }
+  html { font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; }
+  button { background: transparent; font-family: inherit; font-size: 100%; font-weight: inherit; line-height: inherit; color: inherit; margin: 0; padding: 0; cursor: pointer; }
+  .page { padding: 40px; background: #fff; }
+  .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; width: 360px; background: #fff; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    white-space: nowrap; width: 100%; height: 36px; padding: 0 16px;
+    font-size: 14px; font-weight: 500; border-radius: 8px; background: #2563eb; color: white;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="card" id="target">
+      <button class="btn">Send Invite</button>
+    </div>
+  </div>
+</body>
+</html>

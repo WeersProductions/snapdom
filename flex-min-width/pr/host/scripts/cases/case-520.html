@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- #520 (part 1): flex rows inside a 10em container overflow it on the page; the capture squeezed
+     their items into the box. Markup and styles from the issue's repro. -->
+<html>
+<head>
+<style>
+  body { margin: 0; padding: 8px; background: #fff; }
+  #target { width: 10em; background-color: white; }
+  .demo { display: flex; gap: 5px; background-color: yellow; margin: 5px; padding: 5px; }
+  .demo > div { border: 1px solid black; }
+</style>
+</head>
+<body>
+  <div id="target">
+    <div class="demo">
+      <div>11</div><div>22</div><div>33</div><div>44</div><div>55</div>
+      <div>66</div><div>77</div><div>88</div><div>99</div><div>00</div>
+    </div>
+    <div class="demo">
+      <div>123456789012345678901234567890</div>
+    </div>
+  </div>
+</body>
+</html>

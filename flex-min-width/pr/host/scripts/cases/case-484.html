@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- #484: a span with display:block and width:16px, in normal flow (case 1) and as a flex item (case 2).
+     Styles from the issue's repro. The container is 240px wide instead of the full page, to keep the image small. -->
+<html>
+<head>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 8px; background: #fff; }
+  #target { width: 240px; background: #fff; }
+  .item { display: flex; }
+  .tag {
+    display: block; width: 16px; height: 16px; font-size: 10px; line-height: 16px;
+    color: #d95350; border: 1px solid #d95350; border-radius: 4px; text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div id="target">
+    <!-- case 1 -->
+    <span class="tag">T</span>
+    <!-- case 2 -->
+    <div class="item">
+      <span class="tag">T</span>
+    </div>
+  </div>
+</body>
+</html>

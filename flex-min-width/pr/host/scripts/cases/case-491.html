@@ -1,0 +1,34 @@
+<!doctype html>
+<!-- #491: a flex header whose shrink-to-fit action group holds two nowrap buttons; in the capture
+     "Upload Multiple Users" wrapped to a second line. Synthetic copy of the reported header
+     (same shape as __tests__/snapdom.issue491.test.js), with a search box under it as in the report. -->
+<html>
+<head>
+<style>
+  body { margin: 0; padding: 8px; background: #fff; }
+  #target * { box-sizing: border-box }
+  #target { width: 900px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; background: #fff; }
+  #target .header { display: flex; align-items: center; justify-content: space-between }
+  #target .title { margin: 0; font-size: 20px }
+  #target .actions a { text-decoration: none }
+  #target button {
+    display: inline-block; white-space: nowrap; border: none; border-radius: 3px;
+    padding: 4.8px 16px; background: #2d7086; color: #fafafa; font: inherit;
+  }
+  #target .search { margin-top: 8px; display: flex; gap: 8px }
+  #target .search input { flex: 1; font: inherit; padding: 4px 8px; border: 1px solid #999 }
+</style>
+</head>
+<body>
+  <div id="target">
+    <div class="header">
+      <h2 class="title">Users (View All)</h2>
+      <div class="actions">
+          <a href="#"><button type="button">Create New User</button></a>
+            <a href="#"><button type="button">Upload Multiple Users</button></a>
+      </div>
+    </div>
+    <div class="search"><input value="Search users"></div>
+  </div>
+</body>
+</html>

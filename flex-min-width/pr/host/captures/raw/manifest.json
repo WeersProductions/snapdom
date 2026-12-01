@@ -1,0 +1,1220 @@
+{
+  "options": {
+    "embedFonts": false
+  },
+  "builds": {
+    "main": {
+      "commit": "84f93bd95c6ac86d62239258d59795743b1166e0",
+      "describe": "84f93bd9 chore: update contributors list",
+      "dirty": false,
+      "version": "3.8.3",
+      "distSha256": "e7b859ae0a91aea7c73202cfd85906f86fad226a6f7d13be02e93b66773128bc"
+    },
+    "agreed": {
+      "commit": "8ab9fdca6fb339d27c4067d2286a5e074b5cbe3a",
+      "describe": "8ab9fdca fix(styles): keep min-width:auto on flex items unless their row overflows",
+      "dirty": false,
+      "version": "3.8.3",
+      "distSha256": "c94fc5373f3f3587f9058ab501340dadce21af501f4378871ea5a05c924bfce7"
+    },
+    "branch": {
+      "commit": "67bd4189bdcd6b499be154bd33c3030cccd66b38",
+      "describe": "67bd4189 refactor(styles): one function for the flex floor, written and compared (#581)",
+      "dirty": false,
+      "version": "3.8.3",
+      "distSha256": "8ec0dbcc43d93d1c5286672376d8308f1978d6a1b9610312f94005a0b02b676f"
+    }
+  },
+  "engines": {
+    "chromium": "141.0.7390.37",
+    "firefox": "141.0",
+    "webkit": "26.0"
+  },
+  "captures": [
+    {
+      "case": "406",
+      "engine": "chromium",
+      "build": "live",
+      "file": "406-chromium-live.png",
+      "box": {
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 86,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "406",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "chromium",
+      "build": "live",
+      "file": "429-chromium-live.png",
+      "box": {
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 148,
+        "dpr": 2
+      }
+    },
+    {
+      "case": "429",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "chromium",
+      "build": "live",
+      "file": "484-chromium-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 240,
+        "height": 32,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "484",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "chromium",
+      "build": "live",
+      "file": "491-chromium-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 900,
+        "height": 63.59375,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "491",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "chromium",
+      "build": "live",
+      "file": "520-chromium-live.png",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "width": 160,
+        "height": 65,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "520",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "live",
+      "file": "label-chromium-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 436,
+        "height": 80,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-chromium-main-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-chromium-agreed-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-chromium-branch-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "chromium",
+      "build": "live",
+      "file": "wrap-chromium-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 334,
+        "height": 100,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "wrap",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "chromium",
+      "build": "live",
+      "file": "share-chromium-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 316,
+        "height": 36,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "share",
+      "engine": "chromium",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-chromium-main.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "chromium",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-chromium-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "chromium",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-chromium-branch.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "firefox",
+      "build": "live",
+      "file": "406-firefox-live.png",
+      "box": {
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 86,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "406",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "firefox",
+      "build": "live",
+      "file": "429-firefox-live.png",
+      "box": {
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 138,
+        "dpr": 2
+      }
+    },
+    {
+      "case": "429",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "firefox",
+      "build": "live",
+      "file": "484-firefox-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 240,
+        "height": 32,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "484",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "firefox",
+      "build": "live",
+      "file": "491-firefox-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 900,
+        "height": 66.63333129882812,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "491",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "firefox",
+      "build": "live",
+      "file": "520-firefox-live.png",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "width": 160,
+        "height": 67.39999389648438,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "520",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "live",
+      "file": "label-firefox-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 436,
+        "height": 80,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-firefox-main-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-firefox-agreed-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-firefox-branch-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "firefox",
+      "build": "live",
+      "file": "wrap-firefox-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 334,
+        "height": 100,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "wrap",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "firefox",
+      "build": "live",
+      "file": "share-firefox-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 316,
+        "height": 36,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "share",
+      "engine": "firefox",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-firefox-main.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "firefox",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-firefox-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "firefox",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-firefox-branch.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "webkit",
+      "build": "live",
+      "file": "406-webkit-live.png",
+      "box": {
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 86,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "406",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "406",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "406-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "webkit",
+      "build": "live",
+      "file": "429-webkit-live.png",
+      "box": {
+        "x": 40,
+        "y": 40,
+        "width": 360,
+        "height": 132,
+        "dpr": 2
+      }
+    },
+    {
+      "case": "429",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "429",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "429-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "webkit",
+      "build": "live",
+      "file": "484-webkit-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 240,
+        "height": 32,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "484",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "484",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "484-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "webkit",
+      "build": "live",
+      "file": "491-webkit-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 900,
+        "height": 63.59375,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "491",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "491",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "491-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "webkit",
+      "build": "live",
+      "file": "520-webkit-live.png",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "width": 160,
+        "height": 65,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "520",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "520",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "520-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "live",
+      "file": "label-webkit-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 436,
+        "height": 80,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-webkit-main-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-webkit-agreed-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "label-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "label",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "embedded",
+      "options": {},
+      "file": "label-webkit-branch-embedded.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "webkit",
+      "build": "live",
+      "file": "wrap-webkit-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 334,
+        "height": 100,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "wrap",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "wrap",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "wrap-webkit-branch.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "webkit",
+      "build": "live",
+      "file": "share-webkit-live.png",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "width": 316,
+        "height": 36,
+        "dpr": 1
+      }
+    },
+    {
+      "case": "share",
+      "engine": "webkit",
+      "build": "main",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-webkit-main.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "webkit",
+      "build": "agreed",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-webkit-agreed.png",
+      "errors": []
+    },
+    {
+      "case": "share",
+      "engine": "webkit",
+      "build": "branch",
+      "variant": "default",
+      "options": {
+        "embedFonts": false
+      },
+      "file": "share-webkit-branch.png",
+      "errors": []
+    }
+  ]
+}

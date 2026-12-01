@@ -1,0 +1,13 @@
+<!doctype html>
+<!-- #581 demo 1: a wrapping row; 170 + 12 + the blue item's 200px content is more than 318px. -->
+<html>
+<head><style>body { margin: 0; padding: 8px; background: #fff; } #target { display: inline-block; padding: 8px; background: #fff }</style></head>
+<body>
+  <div id="target">
+    <div style="display:flex;flex-wrap:wrap;gap:12px;width:318px">
+      <div style="width:170px;height:36px;background:red"></div>
+      <div style="flex:1 1 0%;background:blue"><i style="display:block;width:200px;height:36px"></i></div>
+    </div>
+  </div>
+</body>
+</html>

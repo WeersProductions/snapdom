@@ -1,0 +1,1333 @@
+{
+  "tolerance": 40,
+  "shift": 3,
+  "builds": {
+    "main": {
+      "commit": "84f93bd95c6ac86d62239258d59795743b1166e0",
+      "describe": "84f93bd9 chore: update contributors list",
+      "dirty": false,
+      "version": "3.8.3",
+      "distSha256": "e7b859ae0a91aea7c73202cfd85906f86fad226a6f7d13be02e93b66773128bc"
+    },
+    "agreed": {
+      "commit": "8ab9fdca6fb339d27c4067d2286a5e074b5cbe3a",
+      "describe": "8ab9fdca fix(styles): keep min-width:auto on flex items unless their row overflows",
+      "dirty": false,
+      "version": "3.8.3",
+      "distSha256": "c94fc5373f3f3587f9058ab501340dadce21af501f4378871ea5a05c924bfce7"
+    },
+    "branch": {
+      "commit": "67bd4189bdcd6b499be154bd33c3030cccd66b38",
+      "describe": "67bd4189 refactor(styles): one function for the flex floor, written and compared (#581)",
+      "dirty": false,
+      "version": "3.8.3",
+      "distSha256": "8ec0dbcc43d93d1c5286672376d8308f1978d6a1b9610312f94005a0b02b676f"
+    }
+  },
+  "engines": {
+    "chromium": "141.0.7390.37",
+    "firefox": "141.0",
+    "webkit": "26.0"
+  },
+  "options": {
+    "embedFonts": false
+  },
+  "results": {
+    "406/chromium/main": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/chromium/agreed": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/chromium/branch": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/firefox/main": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/firefox/agreed": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/firefox/branch": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/webkit/main": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/webkit/agreed": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "406/webkit/branch": {
+      "diff": 0.0,
+      "size": [
+        360,
+        86
+      ],
+      "liveSize": [
+        360,
+        86
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/chromium/main": {
+      "diff": 0.0,
+      "size": [
+        720,
+        296
+      ],
+      "liveSize": [
+        720,
+        296
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/chromium/agreed": {
+      "diff": 0.0,
+      "size": [
+        720,
+        296
+      ],
+      "liveSize": [
+        720,
+        296
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/chromium/branch": {
+      "diff": 0.0,
+      "size": [
+        720,
+        296
+      ],
+      "liveSize": [
+        720,
+        296
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/firefox/main": {
+      "diff": 0.0,
+      "size": [
+        720,
+        276
+      ],
+      "liveSize": [
+        720,
+        276
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/firefox/agreed": {
+      "diff": 0.0,
+      "size": [
+        720,
+        276
+      ],
+      "liveSize": [
+        720,
+        276
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/firefox/branch": {
+      "diff": 0.0,
+      "size": [
+        720,
+        276
+      ],
+      "liveSize": [
+        720,
+        276
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "429/webkit/main": {
+      "diff": 0.35,
+      "size": [
+        720,
+        264
+      ],
+      "liveSize": [
+        720,
+        264
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.35
+    },
+    "429/webkit/agreed": {
+      "diff": 0.35,
+      "size": [
+        720,
+        264
+      ],
+      "liveSize": [
+        720,
+        264
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.35
+    },
+    "429/webkit/branch": {
+      "diff": 0.35,
+      "size": [
+        720,
+        264
+      ],
+      "liveSize": [
+        720,
+        264
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.35
+    },
+    "484/chromium/main": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/chromium/agreed": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/chromium/branch": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/firefox/main": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/firefox/agreed": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/firefox/branch": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/webkit/main": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/webkit/agreed": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "484/webkit/branch": {
+      "diff": 0.0,
+      "size": [
+        240,
+        32
+      ],
+      "liveSize": [
+        240,
+        32
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "491/chromium/main": {
+      "diff": 0.07,
+      "size": [
+        900,
+        64
+      ],
+      "liveSize": [
+        900,
+        64
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.07
+    },
+    "491/chromium/agreed": {
+      "diff": 0.07,
+      "size": [
+        900,
+        64
+      ],
+      "liveSize": [
+        900,
+        64
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.07
+    },
+    "491/chromium/branch": {
+      "diff": 0.07,
+      "size": [
+        900,
+        64
+      ],
+      "liveSize": [
+        900,
+        64
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.07
+    },
+    "491/firefox/main": {
+      "diff": 0.0,
+      "size": [
+        900,
+        67
+      ],
+      "liveSize": [
+        900,
+        67
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "491/firefox/agreed": {
+      "diff": 0.0,
+      "size": [
+        900,
+        67
+      ],
+      "liveSize": [
+        900,
+        67
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "491/firefox/branch": {
+      "diff": 0.0,
+      "size": [
+        900,
+        67
+      ],
+      "liveSize": [
+        900,
+        67
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "491/webkit/main": {
+      "diff": 0.0,
+      "size": [
+        900,
+        64
+      ],
+      "liveSize": [
+        900,
+        64
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "491/webkit/agreed": {
+      "diff": 0.0,
+      "size": [
+        900,
+        64
+      ],
+      "liveSize": [
+        900,
+        64
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "491/webkit/branch": {
+      "diff": 0.0,
+      "size": [
+        900,
+        64
+      ],
+      "liveSize": [
+        900,
+        64
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "520/chromium/main": {
+      "diff": 0.0,
+      "size": [
+        160,
+        65
+      ],
+      "liveSize": [
+        160,
+        65
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "520/chromium/agreed": {
+      "diff": 0.0,
+      "size": [
+        160,
+        65
+      ],
+      "liveSize": [
+        160,
+        65
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "520/chromium/branch": {
+      "diff": 0.0,
+      "size": [
+        160,
+        65
+      ],
+      "liveSize": [
+        160,
+        65
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "520/firefox/main": {
+      "diff": 1.47,
+      "size": [
+        160,
+        67
+      ],
+      "liveSize": [
+        160,
+        68
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 1.47
+    },
+    "520/firefox/agreed": {
+      "diff": 1.47,
+      "size": [
+        160,
+        67
+      ],
+      "liveSize": [
+        160,
+        68
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 1.47
+    },
+    "520/firefox/branch": {
+      "diff": 1.47,
+      "size": [
+        160,
+        67
+      ],
+      "liveSize": [
+        160,
+        68
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 1.47
+    },
+    "520/webkit/main": {
+      "diff": 0.0,
+      "size": [
+        160,
+        65
+      ],
+      "liveSize": [
+        160,
+        65
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "520/webkit/agreed": {
+      "diff": 0.0,
+      "size": [
+        160,
+        65
+      ],
+      "liveSize": [
+        160,
+        65
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "520/webkit/branch": {
+      "diff": 0.0,
+      "size": [
+        160,
+        65
+      ],
+      "liveSize": [
+        160,
+        65
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/chromium/main": {
+      "diff": 9.42,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 9.42
+    },
+    "label/chromium/agreed": {
+      "diff": 11.78,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 11.78
+    },
+    "label/chromium/branch": {
+      "diff": 8.42,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 8.42
+    },
+    "label/chromium/main-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/chromium/agreed-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/chromium/branch-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/firefox/main": {
+      "diff": 9.46,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        1,
+        0
+      ],
+      "bestDiff": 9.05
+    },
+    "label/firefox/agreed": {
+      "diff": 10.85,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        1,
+        0
+      ],
+      "bestDiff": 10.66
+    },
+    "label/firefox/branch": {
+      "diff": 8.2,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        1,
+        0
+      ],
+      "bestDiff": 8.05
+    },
+    "label/firefox/main-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/firefox/agreed-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/firefox/branch-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/webkit/main": {
+      "diff": 9.49,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 9.49
+    },
+    "label/webkit/agreed": {
+      "diff": 11.86,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 11.86
+    },
+    "label/webkit/branch": {
+      "diff": 8.56,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 8.56
+    },
+    "label/webkit/main-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/webkit/agreed-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "label/webkit/branch-embedded": {
+      "diff": 0.0,
+      "size": [
+        436,
+        80
+      ],
+      "liveSize": [
+        436,
+        80
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "wrap/chromium/main": {
+      "diff": 48.93,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 48.93
+    },
+    "wrap/chromium/agreed": {
+      "diff": 0.0,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "wrap/chromium/branch": {
+      "diff": 0.0,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "wrap/firefox/main": {
+      "diff": 48.93,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 48.93
+    },
+    "wrap/firefox/agreed": {
+      "diff": 0.0,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "wrap/firefox/branch": {
+      "diff": 0.0,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "wrap/webkit/main": {
+      "diff": 48.93,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 48.93
+    },
+    "wrap/webkit/agreed": {
+      "diff": 0.0,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "wrap/webkit/branch": {
+      "diff": 0.0,
+      "size": [
+        334,
+        100
+      ],
+      "liveSize": [
+        334,
+        100
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "share/chromium/main": {
+      "diff": 17.58,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 17.58
+    },
+    "share/chromium/agreed": {
+      "diff": 0.0,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "share/chromium/branch": {
+      "diff": 0.0,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "share/firefox/main": {
+      "diff": 17.58,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 17.58
+    },
+    "share/firefox/agreed": {
+      "diff": 0.0,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "share/firefox/branch": {
+      "diff": 0.0,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "share/webkit/main": {
+      "diff": 17.58,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 17.58
+    },
+    "share/webkit/agreed": {
+      "diff": 0.0,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    },
+    "share/webkit/branch": {
+      "diff": 0.0,
+      "size": [
+        316,
+        36
+      ],
+      "liveSize": [
+        316,
+        36
+      ],
+      "bestShift": [
+        0,
+        0
+      ],
+      "bestDiff": 0.0
+    }
+  }
+}
